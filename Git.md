@@ -64,7 +64,19 @@ Adicionar cambios
 Hacer commit
 
     git commit -m "comentario"
-  
+
+Ver log de cambios
+    
+    git log
+ 
+Actualizar local a la última versión guardada en el repositorio
+    
+    git checkout HEAD filename
+
+Actualizar local a una versión especifica    
+    
+    git checkout 55df4c2 filename
+    
 ---
 #### Documentación
   * [Referencia visual](https://marklodato.github.io/visual-git-guide/index-es.html)
