@@ -16,4 +16,4 @@ Al solicitar la clava debe ingresar la que aparece en este archivo
 
     sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 
-
+Se deben instalar los paquetes recomendados
