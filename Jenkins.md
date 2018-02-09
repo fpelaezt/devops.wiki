@@ -1,3 +1,10 @@
+### Jenkins
+* Jenkins is a continuous integration and build server
+* It is used to manually, periodically, or automatically build software development projects
+* It is an open source Continuous Integration tool written in Java (Required Java 8, 9 not supported)
+* Jenkins is used by teams of all different sizes, for projects with various languages
+* Original name: Hudson
+
 ### Ubuntu Installation
 
 Seguir los siguientes pasos
