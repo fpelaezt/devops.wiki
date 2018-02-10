@@ -1,3 +1,16 @@
+### Jenkins
+* Jenkins is a continuous integration and build server
+* It is used to manually, periodically, or automatically build software development projects
+* It is an open source Continuous Integration tool written in Java (Required Java 8, 9 not supported)
+* Jenkins is used by teams of all different sizes, for projects with various languages
+* Original name: Hudson
+* Master and Slave Architecture
+* Concepts
+    * Job / Project: runnable tasks that are controlled / monitored by Jenkins
+    * Slave: computers that are set up to build projects for a master (run slave agent)
+    * Node: Machines in the Jenkins grid (slaves/master)
+    * Executor: separate stream of builds to be run on a node in parallel
+
 ### Ubuntu Installation
 
 Seguir los siguientes pasos
