@@ -23,7 +23,7 @@ Abrir GitBash
     Default region name [us-west-2]:
     Default output format [None]:
  
-PAra verificar se puede validar el siguiente comando
+Para verificar se puede validar el siguiente comando
 
     aws iam list-users --output table
     ---------------------------------------------------------------
@@ -50,3 +50,5 @@ Verificar conexión usando un Script de Python
     'content-length': '557', 'date': 'Sat, 10 Feb 2018 01:25:38 GMT'},
     'RetryAttempts': 0}}
 
+##### Listado Scripts
+###### [crear.sh](https://github.com/fpelaezt/devops/blob/master/aws-scripts-cli/crear.sh)
