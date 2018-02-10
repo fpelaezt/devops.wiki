@@ -8,5 +8,4 @@ Tutoriales herramientas DevOps
 * [Vagrant](https://github.com/fpelaezt/devops/wiki/Vagrant)
 * [AWS](https://github.com/fpelaezt/devops/wiki/AWS)
 * [Markdown](https://github.com/fpelaezt/devops/wiki/Mardown)
-* [Scripts](https://github.com/fpelaezt/devops/wiki/crear.md)
 
