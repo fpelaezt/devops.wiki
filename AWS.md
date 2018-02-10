@@ -41,4 +41,12 @@ PAra verificar se puede validar el siguiente comando
 Verificar conexión usando un Script de Python
 
     # py iam-get-users.py
-    {'Users': [{'Path': '/', 'UserName': 'xxxx', 'UserId': 'xxxx', 'Arn': 'arn:aws:iam::xxxx:user/xxxx', 'CreateDate': datetime.datetime(2018, 2, 10, 0, 43, 11, tzinfo=tzutc())}], 'IsTruncated': False, 'ResponseMetadata': {'RequestId': '4d9cae2b-0e01-11e8-a8d8-xxxx', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': '4d9cae2b-0e01-11e8-a8d8-xxxx', 'content-type': 'text/xml', 'content-length': '557', 'date': 'Sat, 10 Feb 2018 01:25:38 GMT'}, 'RetryAttempts': 0}}
+    {'Users': [{'Path': '/', 'UserName': 'xxxx', 'UserId': 'xxxx', 'Arn':
+    'arn:aws:iam::xxxx:user/xxxx', 'CreateDate': datetime.datetime
+    (2018, 2, 10, 0, 43, 11, tzinfo=tzutc())}], 'IsTruncated': False,
+    'ResponseMetadata': {'RequestId': '4d9cae2b-0e01-11e8-a8d8-xxxx',
+    'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid':
+    '4d9cae2b-0e01-11e8-a8d8-xxxx', 'content-type': 'text/xml', 
+    'content-length': '557', 'date': 'Sat, 10 Feb 2018 01:25:38 GMT'},
+    'RetryAttempts': 0}}
+
