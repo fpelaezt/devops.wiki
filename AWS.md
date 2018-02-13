@@ -50,5 +50,51 @@ Verificar conexión usando un Script de Python
     'content-length': '557', 'date': 'Sat, 10 Feb 2018 01:25:38 GMT'},
     'RetryAttempts': 0}}
 
-##### Listado Scripts
+##### Despliegue automático usando CLI (bash scripts)
+Descargar el proyecto https://github.com/fpelaezt/devops
+
+Ubicarse en la ruta aws-scripts-cli
+
+    pwd
+    /d/AWS/git/devops/aws-scripts-cli
+
+Ejecutar el script de creación mediante el siguiente comando
+
+    sh master/master.sh
+    cli
+    running from correct directory
+    running from correct directory
+    vpc_id=vpc-cfd254b6
+    waiting for vpc... available
+    igw=igw-cdaa00ab
+    attaching igw
+    rtb_id=rtb-6007a418
+    subnet_id=subnet-ed372ea5
+    {
+        "AssociationId": "rtbassoc-a4dccbdf"
+    }
+    subnet_id=subnet-279c625e
+    {
+        "AssociationId": "rtbassoc-8ad8cff1"
+    }
+    creating route from igw
+    {
+        "Return": true
+    }
+    vpc setup done
+    
+
+Para eliminar los recursos creados se ejecuta el siguiente script
+
+    $ sh master/delete.sh
+    DELETE ALL AWS ASSETS? <Y/N> Y
+    PROCEEDING...
+    running from correct directory
+    vpc_id=vpc-cfd254b6
+    igw_id=igw-cdaa00ab
+    subnet_id=subnet-ed372ea5
+    subnet_id=subnet-279c625e
+    all deleted
+
+
 ###### [crear.sh](https://github.com/fpelaezt/devops/blob/master/aws-scripts-cli/crear.sh)
