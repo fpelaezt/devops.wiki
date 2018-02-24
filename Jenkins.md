@@ -17,7 +17,7 @@ Seguir los siguientes pasos
 
     wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
     vi /etc/apt/sources.list
-    sudo deb http://pkg.jenkins-ci.org/debian-stable binary/
+    deb http://pkg.jenkins-ci.org/debian-stable binary/
     sudo apt-get update
     sudo apt-get install -y jenkins
     sudo service jenkins start
@@ -25,8 +25,26 @@ Seguir los siguientes pasos
 Luego de la instalación se puede ingresar al portal web de Jenkins usando el puerto 8080
 http://server-name:8080
 
+### Configurar Jenkins
 Al solicitar la clava debe ingresar la que aparece en este archivo
 
     sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 
-Se deben instalar los paquetes recomendados
+* Cambiar la clave de usuario "admin"
+* Instalar Plugin LOCALE para activar idioma en ingles
+    * Configuracion -> Default Language: en_EN (ignorar browser)
+* Instalar Git
+* Instakar JAVA
+    * apt-get install default-jdk
+* Instalar Maven
+    * apt-get install maven
+    * Configurar JAVA_HOME
+    * Averiguar Java location: file /etc/alternatives/java /etc/alternatives/javac
+    * edit /etc/environment with JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64"
+    * export JAVA_HOME
+    * mvn -v
+
+* Global Configuration
+    * JDK (localSDK, JAVA_HOME)
+    * GIT (localGit, git)
+    * MAVEN (localMaven, MAVEN_HOME)
