@@ -29,9 +29,34 @@ The file [EC2-Basic](https://github.com/fpelaezt/devops/CloudFormation/EC2-Insta
 
 The file [WP-Template](https://github.com/fpelaezt/devops/CloudFormation/WordPress_Single_Instance.json) create an WordPress EC2 Instance with MySQL.
 
-* VPC template
-[Complete-VPCTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/VPC-Template.yml)
-[CustomizeBasic-VPCTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/VPC-Basic.yml)
+* VPC Complete template: [Complete-VPCTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/VPC-Template.yml)
+
+### Automation project with embeded stacks
+
+The following two templates show how to use cross-stack with is really helpful when do you want create a resource using an already existing resource. The first template has the neccesary configuration to deploy a functional VPC whit the following components
+* 2 Public Subnet in differents AZ
+* 2 Private SubnetIGW in differents AZ
+* 1 PublicRoute
+* 1 PrivateRoute
+* Their corresponding SubnetRouteTableAssociation
+* 2 NatGateway deployed into each AZ
+* ExportParameters that is use for the as a input parameters for the second template.
+
+Click in the following link [CustomizeBasic-VPCTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/VPC-Basic.yml)
+
+At the end you should see in the CloudFormation console a message CREATE_COMPLETE
+
+Now that you have created the network, you can start deploying EC2 instances in the VPC. The following template creates
+* 1 Instances in the AZ
+
+Click in the following link to access the template [CustomizeBasic-InstancesTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/PopulateInstances2VPC.yml)
+
+
+
+
+    
+
+
 
 
 
