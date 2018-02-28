@@ -1,6 +1,9 @@
 ### Infrastructure Automation
 
 * Install CHEF SDK on my laptop
+For RedHat linux 
+    rpm -Uvh https://packages.chef.io/files/stable/chefdk/2.4.17/el/7/chefdk-2.4.17-1.el7.x86_64.rpm
+
 * Run an EC2 Instance with Redhat
 * Connect via SSH and run the following command
 
