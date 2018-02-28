@@ -23,7 +23,7 @@ A CloudFormation template has the following sintax
 
 * EC2 template
 
-The file [EC2-Basic](https://github.com/fpelaezt/devops/CloudFormation/EC2-Instance-Basic-v1-0.yml) shows how to create an EC2 Instance (a KeyPair named devops01 must be created before) which uses a Public AMI "ami-03bf2e33".
+The file [EC2-Basic](https://github.com/fpelaezt/devops/blob/master/CloudFormation/EC2-Instance-Basic-v1-0.yml) shows how to create an EC2 Instance (a KeyPair named devops01 must be created before) which uses a Public AMI "ami-03bf2e33".
 
 * WordPress template
 
