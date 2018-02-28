@@ -31,6 +31,8 @@ The file [WP-Template](https://github.com/fpelaezt/devops/CloudFormation/WordPre
 
 * VPC Complete template: [Complete-VPCTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/VPC-Template.yml)
 
+* You can find anothers CloudFormation templates in this link [Templates](https://github.com/fpelaezt/devops/blob/master/CloudFormation/)
+
 ### Automation project with embeded stacks
 
 The following two templates show how to use cross-stack with is really helpful when do you want create a resource using an already existing resource. The first template has the neccesary configuration to deploy a functional VPC whit the following components
