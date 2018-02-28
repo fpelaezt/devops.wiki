@@ -27,7 +27,7 @@ The file [EC2-Basic](https://github.com/fpelaezt/devops/blob/master/CloudFormati
 
 * WordPress template
 
-The file [WP-Template](https://github.com/fpelaezt/devops/CloudFormation/WordPress_Single_Instance.json) create an WordPress EC2 Instance with MySQL.
+The file [WP-Template](https://github.com/fpelaezt/devops/blob/master/CloudFormation/WordPress_Single_Instance.json) create an WordPress EC2 Instance with MySQL.
 
 * VPC Complete template: [Complete-VPCTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/VPC-Template.yml)
 
