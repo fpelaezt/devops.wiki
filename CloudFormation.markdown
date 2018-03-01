@@ -50,6 +50,9 @@ At the end you should see in the CloudFormation console a message CREATE_COMPLET
 
 Now that you have created the network, you can start deploying EC2 instances in the VPC. The following template creates
 * 1 Instances in the AZ
+In order to successfully create this stack, you must assure that:
+* The imageId is valid for your Region (ImageId: ami-864ce7fe) or change the AMI in the template
+* A KeyPair called DevOps01 must exist or you can use your own and change the KeyName
 
 Click in the following link to access the template [CustomizeBasic-InstancesTemplate](https://github.com/fpelaezt/devops/blob/master/CloudFormation/PopulateInstances2VPC.yml)
 
