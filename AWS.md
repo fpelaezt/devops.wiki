@@ -50,6 +50,8 @@ Verificar conexión usando un Script de Python
     'content-length': '557', 'date': 'Sat, 10 Feb 2018 01:25:38 GMT'},
     'RetryAttempts': 0}}
 
+##### Useful AWSCLI commands
+
 ##### Despliegue automático usando CLI (bash scripts)
 Descargar el proyecto https://github.com/fpelaezt/devops
 
