@@ -68,6 +68,7 @@ Hacer commit
 Ver log de cambios
     
     git log
+    git log --pretty=oneline
  
 Actualizar local a la última versión guardada en el repositorio
     
